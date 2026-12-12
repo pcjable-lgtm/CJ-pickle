@@ -4,8 +4,8 @@
  * RELAY_BASE_URL   : Render에 올린 ai-office-relay 주소 (끝에 / 없이)
  */
 window.AI_OFFICE_CONFIG = {
-  GOOGLE_CLIENT_ID: "", // 예: "1234567890-abc.apps.googleusercontent.com"
-  RELAY_BASE_URL: "", // 예: "https://ai-office-relay.onrender.com"
+  GOOGLE_CLIENT_ID: "880319501892-7u10f3rvp8k3ebsec7nmiisds9rsird1.apps.googleusercontent.com",
+  RELAY_BASE_URL: "https://cj-pickle2.onrender.com",
 
   // 폴링 주기 (밀리초). 비워 두면 25초 / 28초가 쓰입니다.
   ORDER_POLL_MS: 25000,
